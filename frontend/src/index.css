@@ -1,1 +1,51 @@
 @import "tailwindcss";
+@keyframes border-spin {
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.animated-border {
+  position: relative;
+  border-radius: 12px;
+  padding: 2px;
+  overflow: hidden;
+}
+
+.animated-border::before {
+  content: "";
+  position: absolute;
+  inset: -2px;
+  background: linear-gradient(90deg, transparent, #808d94, transparent);
+  animation: border-spin 4s linear infinite;
+}
+
+.animated-border::after {
+  content: "";
+  position: absolute;
+  inset: 5px;
+  background: rgba(0,0,0,0.15);
+  border-radius: 10px;
+}
+
+.animated-border > div {
+  position: relative;
+  z-index: 1;
+}
+.product-bg {
+  background: linear-gradient(-45deg, #926767, #8fc5c5, #7f6d81, #749793);
+  background-size: 400% 400%;
+  animation: gradientMove 4s ease infinite;
+}
+
+@keyframes gradientMove {
+  30% {
+    background-position: 4% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 200% 50%;
+  }
+}

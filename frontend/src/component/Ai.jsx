@@ -73,11 +73,11 @@ window.speechSynthesis.speak(utterence)
    setActiveAi(false)
   }
   return (
-    <div className='fixed lg:bottom-[20px] md:bottom-[40px] bottom-[80px] left-[2%] ' onClick={()=>{recognition.start();
+    <div className='fixed lg:bottom-[0.001px] md:bottom-[0.00px] bottom-[0.00px] left-[0.0001%] ' onClick={()=>{recognition.start();
     openingSound.play()
     setActiveAi(true)
     }}>
-      <img src={ai} alt="" className={`w-[100px] cursor-pointer ${activeAi ? 'translate-x-[10%] translate-y-[-10%] scale-125 ' : 'translate-x-[0] translate-y-[0] scale-100'} transition-transform` } style={{
+      <img src={ai} alt="" className={`w-[0.001px] cursor-pointer ${activeAi ? 'translate-x-[0.001%] translate-y-[-0.001%] scale-125 ' : 'translate-x-[0] translate-y-[0] scale-100'} transition-transform` } style={{
         filter: ` ${activeAi?"drop-shadow(0px 0px 30px #00d2fc)":"drop-shadow(0px 0px 20px black)"}`
       }}/>
     </div>
